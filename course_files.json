@@ -1,0 +1,150 @@
+{
+    "SPRING 2026  Agentic AI": [
+        {
+            "name": "Reference Research Paper # 1 File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/317054/mod_resource/content/1/Agentic_AI_Autonomous_Intelligence_for_Complex_GoalsA_Comprehensive_Survey.pdf"
+        },
+        {
+            "name": "AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/317055/mod_resource/content/1/AI%20Agents%20vs%20Agentic%20AI%20A%20Conceptual%20taxonomy%2C%20applications.pdf"
+        },
+        {
+            "name": "Attention Is All You Need File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/317056/mod_resource/content/1/Attention%20Is%20All%20You%20Need.pdf"
+        },
+        {
+            "name": "Lecture # 1 File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/316528/mod_resource/content/1/1-Agentic%20AI.pptx"
+        },
+        {
+            "name": "Comparison between Generative AI, AI Agent & Agentic AI File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/316991/mod_resource/content/1/1.1-Agentic%20AI.pptx"
+        },
+        {
+            "name": "Large Language Model (LLM) File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/316990/mod_resource/content/1/3-Large%20Language%20Models.pptx"
+        },
+        {
+            "name": "Core Capabilities of AI Agents File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/317886/mod_resource/content/1/2-Core%20Capabilities%20of%20AI%20Agents.pptx"
+        },
+        {
+            "name": "Agentic AI Design Pattern File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/319689/mod_resource/content/1/4-Design%20Patterns%20in%20Agentic%20AI.pptx"
+        },
+        {
+            "name": "LangChain Framework File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/320677/mod_resource/content/1/5-langchain.pptx"
+        },
+        {
+            "name": "LangGraph Framework File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/322110/mod_resource/content/1/6-LangGraph.pptx"
+        },
+        {
+            "name": "RAG File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/323002/mod_resource/content/1/7-RAG.pptx"
+        },
+        {
+            "name": "Disucssion on Research Paper \"Attention Is All You Need \" File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/323220/mod_resource/content/1/Attention%20Is%20All%20You%20Need.pdf"
+        },
+        {
+            "name": "Agentic RAG File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/323221/mod_resource/content/1/8-Agentic%20RAG.pptx"
+        },
+        {
+            "name": "How RAG Works? File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324279/mod_resource/content/1/7.1-How%20RAG%20Works.pptx"
+        },
+        {
+            "name": "RAG vs Agentic RAG File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324280/mod_resource/content/1/10-RAG-vs-AgenticRAG.pptx"
+        },
+        {
+            "name": "n8n File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324282/mod_resource/content/1/n8n_Complete_Presentation.pptx"
+        },
+        {
+            "name": "Prompt & Types of Prompt File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324281/mod_resource/content/1/12-Types%20of%20Prompt.pptx"
+        }
+    ],
+    "SPRING 2026  Web Applications Development": [
+        {
+            "name": "Web Application Development - CourseOutline File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/322004/mod_resource/content/0/Web%20Application%20Development%20-%20CourseOutline.docx"
+        }
+    ],
+    "SPRING 2026  Network Programming": [
+        {
+            "name": "NetworkProgramming v2 File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/316565/mod_resource/content/0/NetworkProgramming%20v2.pdf"
+        },
+        {
+            "name": "NetworkProgramming File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/321710/mod_resource/content/0/NetworkProgramming.pdf"
+        },
+        {
+            "name": "BookChapter wise Code File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/320132/mod_resource/content/0/BookChapter_wise_Code.rar?forcedownload=1"
+        },
+        {
+            "name": "EmailSender File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324097/mod_resource/content/0/EmailSender.rar?forcedownload=1"
+        },
+        {
+            "name": "Async File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324098/mod_resource/content/0/Async.zip?forcedownload=1"
+        },
+        {
+            "name": "01 Lec 01 NP File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/316566/mod_resource/content/0/01_Lec_01_NP.pptx"
+        },
+        {
+            "name": "EmailSender File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324308/mod_resource/content/0/EmailSender.rar?forcedownload=1"
+        },
+        {
+            "name": "NetworkProgramming File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324309/mod_resource/content/0/NetworkProgramming.pdf"
+        }
+    ],
+    "SPRING 2026  Compiler Construction": [
+        {
+            "name": "Lexical Analysis File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/317727/mod_resource/content/1/Lexical-Analysis.pdf"
+        },
+        {
+            "name": "Minimization of DFA File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/319673/mod_resource/content/1/Minimization%20of%20DFA.pdf"
+        },
+        {
+            "name": "Predictive Parsing, Left Factoring File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/320554/mod_resource/content/1/Predictive%20parsingLeft%20factoring.pdf"
+        },
+        {
+            "name": "Lecture#1 File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/320555/mod_resource/content/1/Lecture%231.pdf"
+        },
+        {
+            "name": "Lecture#2&3 (Top Down Parsing) File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/320556/mod_resource/content/1/Lecture%20%233%20Top%20Down.pdf"
+        },
+        {
+            "name": "Bottom up Parsing LR(0) File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/323010/mod_resource/content/1/Bottom%20Up%20Parser.pdf"
+        },
+        {
+            "name": "SLR(1) & CLR(1) File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/323011/mod_resource/content/1/SLR%281%29%20CLR%281%29.pdf"
+        },
+        {
+            "name": "SDT & AST File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324213/mod_resource/content/1/SDTAST.pdf"
+        },
+        {
+            "name": "OPP File",
+            "url": "https://lms.kiet.edu.pk/kietlms/pluginfile.php/324214/mod_resource/content/1/OPP.pdf"
+        }
+    ]
+}

@@ -1,0 +1,83 @@
+[
+    {
+        "course": "SPRING 2026  Agentic AI",
+        "assignment": "Assignment#1",
+        "due_date": "Friday, 13 March 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "Write in your own words the difference between Generative AI, AI Agents, and Agentic AI, with examples and by showing the results of a Python program.",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=179101"
+    },
+    {
+        "course": "SPRING 2026  Agentic AI",
+        "assignment": "Assignment # 2",
+        "due_date": "Monday, 30 March 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "i) Define Agentic Loop with examples ?ii) Building a basic \"ReAct\" loop from scratch without using any frameworks.",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=180424"
+    },
+    {
+        "course": "SPRING 2026  Agentic AI",
+        "assignment": "Assignment # 3 - Agentic AI Design Pattern",
+        "due_date": "Tuesday, 7 April 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "i) Explain the concept of design patterns in the context of agentic AI. How do these patterns improve the development of Agentic AI systems?ii) Describe the following Agentic AI design patterns with suitable examples: Reflection Pattern Multi-Agent Pattern (explain the role of orchestrator in Multi Agent Pattern)",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=182537"
+    },
+    {
+        "course": "SPRING 2026  Agentic AI",
+        "assignment": "Assignment # 4 - LangChain Framework",
+        "due_date": "Monday, 13 April 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "i) Run & generate the output of the below langchain framework program, using python, ollama, mistral modelii) Explain prompt templateiii) Explain LCEL (LangChain Expression Language) with exampleimport gradio as grfrom langchain.chat_models import init_chat_model # Modern unified entry pointfrom langchain_core.prompts import PromptTemplateimport os# --- 1. MODEL CONFIGURATION ---# We switch model_provider to \"ollama\" and model to \"mistral\"# No API Key is required for local Ollamamodel = init_cha",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=183190"
+    },
+    {
+        "course": "SPRING 2026  Agentic AI",
+        "assignment": "Assignment # 5 Questions - Self Study Topic \"Model Context Protocol\"",
+        "due_date": "Tuesday, 19 May 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "Define the Model Context Protocol (MCP) and explain its purpose in AI applications.How does MCP help Large Language Models interact with external tools, APIs, and data sources?Explain the architecture of MCP with suitable examples & diagrams.Suppose you are developing an Agentic AI-powered healthcare assistant. Explain how MCP can be used to connect the LLM with: patient records, scheduling systems, and medical knowledge bases.",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=185467"
+    },
+    {
+        "course": "SPRING 2026  Web Applications Development",
+        "assignment": "Examination: Mid Term (Spring-2026) Assignment",
+        "due_date": "Tuesday, 28 April 2026, 11:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "Karachi Institute of Economics and Technology - North Campus Course: Web Application Development Faculty: Zafar Iqbal Max Duration 2 Hours Class ID: 119577 Total Marks: 25 Examination: Mid Term (Spring-2026) Date: 28-04-2026",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=184372"
+    },
+    {
+        "course": "SPRING 2026  Compiler Construction",
+        "assignment": "Assignment#1 (Submission)",
+        "due_date": "Monday, 13 April 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "Assignment 1.docx Sunday, 5 April 2026, 3:10 PM",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=182885"
+    },
+    {
+        "course": "SPRING 2026  Compiler Construction",
+        "assignment": "PROJECT (Submission) Assignment",
+        "due_date": "Saturday, 2 May 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "Dear Students,The project is based on the Lexical Analyzer. Please read the provided PDF file carefully Lexical Analyzer Project.pdf Sunday, 5 April 2026, 3:22 PM",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=182886"
+    },
+    {
+        "course": "SPRING 2026  Compiler Construction",
+        "assignment": "Assignment#2 (Submission)",
+        "due_date": "Sunday, 24 May 2026, 12:00 AM",
+        "submission_status": "Submitted",
+        "submitted": true,
+        "instructions": "Assignment 2.docx Sunday, 17 May 2026, 11:20 AM",
+        "url": "https://lms.kiet.edu.pk/kietlms/mod/assign/view.php?id=185257"
+    }
+]
